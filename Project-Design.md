@@ -28,19 +28,28 @@ makeStep(game_id, from_cell, to_cell)
 
 **MARK FIGURES BELONGING TO A PLAYER**
 
-1. Whenever a game is created, we store in database:
+1 -- Whenever a game is created, we store in database:
+
 * randomly generated unique game id
+
 * participants = [creator]
+
 * state = NOT_STARTED
+
 * active_player = creator
 
-2. Whenever a player joins a game, we update game in db:
+2 -- Whenever a player joins a game, we update game in db:
+
 * participants = [creator, joiningPlayer]
+
 * state = IN_PROGRESS
 
-3. Whenever a player makes a step(turn), we update in db:
+3 -- Whenever a player makes a step(turn), we update in db:
+
 * save the turn (from, to, player)
+
 * ??(state = IS_OVER)
+
 * active_player
 
 ## Persistence Layer
