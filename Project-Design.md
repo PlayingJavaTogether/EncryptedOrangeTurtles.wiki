@@ -8,13 +8,13 @@
 
 ## Client
 
-0. Clients are able to create/join games.
+0 Clients are able to create/join games.
 joinGame()
 returns game_id.
-1. Clients are constantly polling Game Service for state update.
+1 Clients are constantly polling Game Service for state update.
 getGameState(game_id)
 returns table_state AND last_step (AND active_player -- can be retrieved from last_step)
-2. Clients can make steps by making requests.
+2 Clients can make steps by making requests.
 makeStep(game_id, from_cell, to_cell)
 
 ## Game Service
