@@ -59,6 +59,9 @@ Handles all game logic (checkers rules)
 Tables:
 
 Games - Stores all games in their different states
+
 Participants? - Stores mapping of participants to games
+
 Steps/Turns - Stored ordered steps made in game (including player)
+
 Stats - Stores game statistics per user
