@@ -4,7 +4,6 @@
 
 * Client (Android app)
 * Game Service (.NET (C#) or Java (Scala, Java) or Python)
-** Handles all game logic (checkers rules)
 * Persistence Layer (SQLite or MySQL)
 
 ## Client
@@ -26,6 +25,8 @@ returns table_state AND last_step (AND active_player -- can be retrieved from la
 makeStep(game_id, from_cell, to_cell)
 
 ## Game Service
+
+Handles all game logic (checkers rules)
 
 **MARK FIGURES BELONGING TO A PLAYER**
 
