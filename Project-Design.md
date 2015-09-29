@@ -4,6 +4,7 @@
 
 * Client (Android app)
 * Game Service (.NET (C#) or Java (Scala, Java) or Python)
+** Handles all game logic (checkers rules)
 * Persistence Layer (SQLite or MySQL)
 
 ## Client
