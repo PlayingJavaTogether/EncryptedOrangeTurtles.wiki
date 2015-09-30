@@ -1,1 +1,3 @@
-Welcome to the EncryptedOrangeTurtles wiki!
+# TOC
+
+* [Project Design](https://github.com/PlayingJavaTogether/EncryptedOrangeTurtles/wiki/Project-Design)
