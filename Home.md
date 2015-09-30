@@ -1,3 +1,3 @@
 # TOC
 
-* [Project Design](https://github.com/PlayingJavaTogether/EncryptedOrangeTurtles/wiki/Project-Design)
+* [Project Design](https://github.com/PlayingJavaTogether/EncryptedOrangeTurtles/wiki/1.x-Project-Design)
